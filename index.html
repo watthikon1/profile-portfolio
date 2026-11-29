@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ชื่อของคุณ — Profile &amp; Portfolio</title>
+  <meta name="description" content="เว็บโปรไฟล์และแฟ้มสะสมผลงานแบบเรียบง่าย" />
+
+  <!-- ฟอนต์ภาษาไทยและอังกฤษที่อ่านง่าย -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Sans+Thai:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-wrapper">
+    <!-- ==================== 1. แถบนำทางด้านบน (Navigation) ==================== -->
+    <header class="site-header">
+      <a href="#" class="brand-name">yourname.</a>
+      <nav class="site-nav" aria-label="เมนูหลัก">
+        <a href="#works">ผลงาน</a>
+        <a href="#about">เกี่ยวกับ</a>
+        <a href="#contact">ติดต่อ</a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- ==================== 2. ส่วนแนะนำตัว (Profile Hero) ==================== -->
+      <section class="hero" aria-labelledby="profile-name">
+        <div class="hero-profile">
+          <!-- เปลี่ยนเป็นรูปโปรไฟล์ของคุณได้ที่ assets/avatar.svg หรือใช้ .jpg/.png -->
+          <img
+            src="assets/avatar.svg"
+            alt="รูปโปรไฟล์ของ ชื่อของคุณ"
+            class="avatar"
+            width="88"
+            height="88"
+          />
+          <div class="hero-intro">
+            <span class="status-badge">
+              <span class="status-dot" aria-hidden="true"></span>
+              พร้อมรับงาน / เปิดรับโอกาสใหม่
+            </span>
+            <h1 id="profile-name">สวัสดีครับ, ผมชื่อ [ชื่อ-นามสกุลของคุณ]</h1>
+            <p class="role-title">นักออกแบบและพัฒนาเว็บ • Creative Developer</p>
+          </div>
+        </div>
+
+        <p class="hero-bio">
+          ผมสนใจการสร้างงานที่เรียบง่าย ใช้งานได้จริง และใส่ใจรายละเอียดเล็กๆ น้อยๆ
+          หน้านี้รวบรวมโปรไฟล์และผลงานบางส่วนที่ผมภูมิใจตลอดช่วงที่ผ่านมาครับ
+        </p>
+
+        <div class="hero-actions">
+          <a href="#works" class="btn btn-primary">ดูผลงานทั้งหมด</a>
+          <a href="#contact" class="btn btn-secondary">ติดต่อพูดคุย</a>
+        </div>
+      </section>
+
+      <!-- ==================== 3. แฟ้มสะสมผลงาน (Portfolio / Selected Works) ==================== -->
+      <section id="works" class="section" aria-labelledby="works-heading">
+        <div class="section-header">
+          <h2 id="works-heading">ผลงานคัดสรร</h2>
+          <p class="section-subtitle">คลิกที่การ์ดเพื่อดูรายละเอียดเพิ่มเติม</p>
+        </div>
+
+        <div class="works-grid">
+          <!-- ผลงานชิ้นที่ 1 -->
+          <article
+            class="work-card"
+            tabindex="0"
+            role="button"
+            data-title="Minimal Note App"
+            data-category="Web Application • 2026"
+            data-image="assets/work-1.svg"
+            data-description="เว็บแอปจดบันทึกแบบมินิมอลที่เน้นความเร็วและการจัดหมวดหมู่ด้วยแท็ก รองรับการใช้งานออฟไลน์และซิงก์ข้อมูลอัตโนมัติ"
+            data-tags="HTML,CSS,JavaScript,Local Storage"
+            data-link="https://github.com/username/minimal-note"
+          >
+            <div class="work-thumb">
+              <img src="assets/work-1.svg" alt="ภาพตัวอย่างผลงาน Minimal Note App" loading="lazy" />
+            </div>
+            <div class="work-body">
+              <div class="work-meta">
+                <span class="work-tag">Web App</span>
+                <span class="work-year">2026</span>
+              </div>
+              <h3 class="work-title">Minimal Note App</h3>
+              <p class="work-summary">เว็บแอปจดบันทึกแบบมินิมอล เน้นความเร็วและการจัดระเบียบไอเดีย</p>
+            </div>
+          </article>
+
+          <!-- ผลงานชิ้นที่ 2 -->
+          <article
+            class="work-card"
+            tabindex="0"
+            role="button"
+            data-title="Studio Landing Page"
+            data-category="UI Design & Frontend • 2025"
+            data-image="assets/work-2.svg"
+            data-description="ออกแบบและพัฒนาหน้าเว็บไซต์แนะนำสตูดิโอสร้างสรรค์ เน้นการจัดวางตัวอักษรที่อ่านง่าย ภาพขนาดใหญ่ และรองรับการแสดงผลทุกหน้าจอ"
+            data-tags="UI Design,Responsive,CSS Grid"
+            data-link="https://github.com/username/studio-landing"
+          >
+            <div class="work-thumb">
+              <img src="assets/work-2.svg" alt="ภาพตัวอย่างผลงาน Studio Landing Page" loading="lazy" />
+            </div>
+            <div class="work-body">
+              <div class="work-meta">
+                <span class="work-tag">UI &amp; Web</span>
+                <span class="work-year">2025</span>
+              </div>
+              <h3 class="work-title">Studio Landing Page</h3>
+              <p class="work-summary">หน้าเว็บแนะนำสตูดิโอ ดีไซน์สะอาดตาและโหลดไวบนมือถือ</p>
+            </div>
+          </article>
+
+          <!-- ผลงานชิ้นที่ 3 -->
+          <article
+            class="work-card"
+            tabindex="0"
+            role="button"
+            data-title="Personal Finance Tracker"
+            data-category="Side Project • 2025"
+            data-image="assets/work-3.svg"
+            data-description="เครื่องมือบันทึกรายรับ-รายจ่ายส่วนตัวแบบง่ายๆ พร้อมสรุปภาพรวมรายเดือนเป็นกราฟที่เข้าใจได้ทันที"
+            data-tags="Dashboard,Chart,JavaScript"
+            data-link="https://github.com/username/finance-tracker"
+          >
+            <div class="work-thumb">
+              <img src="assets/work-3.svg" alt="ภาพตัวอย่างผลงาน Personal Finance Tracker" loading="lazy" />
+            </div>
+            <div class="work-body">
+              <div class="work-meta">
+                <span class="work-tag">Side Project</span>
+                <span class="work-year">2025</span>
+              </div>
+              <h3 class="work-title">Personal Finance Tracker</h3>
+              <p class="work-summary">โปรเจกต์บันทึกรายรับ-รายจ่ายส่วนตัว พร้อมสรุปกราฟรายเดือน</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ==================== 4. เกี่ยวกับตัวฉันและทักษะ (About & Skills) ==================== -->
+      <section id="about" class="section" aria-labelledby="about-heading">
+        <div class="section-header">
+          <h2 id="about-heading">เกี่ยวกับ &amp; ทักษะ</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text">
+            <p>
+              มีประสบการณ์ในการออกแบบและสร้างงานดิจิทัล โดยเน้นความสมดุลระหว่างความสวยงามและความเข้าใจง่ายของผู้ใช้งาน
+            </p>
+            <p>
+              ปัจจุบันกำลังมองหาโปรเจกต์สนุกๆ ที่ได้ร่วมงานกับทีมที่ใส่ใจในคุณภาพของงาน
+            </p>
+          </div>
+
+          <div class="skills-box">
+            <h3>เครื่องมือและความถนัด</h3>
+            <ul class="skills-list">
+              <li>UI / UX Design</li>
+              <li>HTML &amp; CSS</li>
+              <li>JavaScript</li>
+              <li>Responsive Web</li>
+              <li>Figma</li>
+              <li>Git &amp; GitHub</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== 5. ช่องทางติดต่อ (Contact) ==================== -->
+      <section id="contact" class="section contact-section" aria-labelledby="contact-heading">
+        <div class="contact-card">
+          <h2 id="contact-heading">มาคุยกันได้นะครับ</h2>
+          <p>
+            หากสนใจร่วมงาน สอบถามข้อมูล หรือแค่อยากทักทาย สามารถติดต่อผมได้ทางอีเมลหรือโซเชียลด้านล่างนี้เลยครับ
+          </p>
+
+          <div class="contact-actions">
+            <a href="mailto:hello@example.com" class="btn btn-primary">
+              ส่งอีเมลหาผม
+            </a>
+            <button
+              type="button"
+              class="btn btn-secondary"
+              id="copy-email-btn"
+              data-email="hello@example.com"
+            >
+              คัดลอกอีเมล
+            </button>
+          </div>
+
+          <div class="social-links" aria-label="ช่องทางโซเชียล">
+            <a href="https://github.com/username" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <span aria-hidden="true">·</span>
+            <a href="https://linkedin.com/in/username" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <span aria-hidden="true">·</span>
+            <a href="https://instagram.com/username" target="_blank" rel="noopener noreferrer">Instagram</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ==================== 6. ส่วนท้าย (Footer) ==================== -->
+    <footer class="site-footer">
+      <p>© <span id="current-year">2026</span> [ชื่อของคุณ]. Built simply for GitHub Pages.</p>
+    </footer>
+  </div>
+
+  <!-- ==================== Modal แสดงรายละเอียดผลงาน ==================== -->
+  <div
+    class="modal-backdrop"
+    id="work-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title"
+    hidden
+  >
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="modal-close-btn" aria-label="ปิดหน้าต่าง">
+        ✕
+      </button>
+      <div class="modal-image-wrap">
+        <img id="modal-image" src="" alt="" />
+      </div>
+      <div class="modal-content">
+        <p class="modal-category" id="modal-category"></p>
+        <h3 id="modal-title"></h3>
+        <p class="modal-description" id="modal-description"></p>
+        <div class="modal-tags" id="modal-tags"></div>
+        <div class="modal-footer">
+          <a
+            id="modal-link"
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-primary"
+          >
+            ดูโปรเจกต์ / ซอร์สโค้ด
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
