@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ชื่อของคุณ — Profile &amp; Portfolio</title>
-  <meta name="description" content="เว็บโปรไฟล์และแฟ้มสะสมผลงานแบบเรียบง่าย" />
+  <title>Watthikon Dong — Profile &amp; Portfolio</title>
+  <meta name="description" content="โปรไฟล์และแฟ้มสะสมผลงานเว็บของ Watthikon Dong" />
 
   <!-- ฟอนต์ภาษาไทยและอังกฤษที่อ่านง่าย -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -20,7 +20,7 @@
   <div class="page-wrapper">
     <!-- ==================== 1. แถบนำทางด้านบน (Navigation) ==================== -->
     <header class="site-header">
-      <a href="#" class="brand-name">yourname.</a>
+      <a href="#" class="brand-name">watthikon.</a>
       <nav class="site-nav" aria-label="เมนูหลัก">
         <a href="#works">ผลงาน</a>
         <a href="#about">เกี่ยวกับ</a>
@@ -32,10 +32,10 @@
       <!-- ==================== 2. ส่วนแนะนำตัว (Profile Hero) ==================== -->
       <section class="hero" aria-labelledby="profile-name">
         <div class="hero-profile">
-          <!-- เปลี่ยนเป็นรูปโปรไฟล์ของคุณได้ที่ assets/avatar.svg หรือใช้ .jpg/.png -->
           <img
-            src="assets/avatar.svg"
-            alt="รูปโปรไฟล์ของ ชื่อของคุณ"
+            src="https://avatars.githubusercontent.com/u/123721538?v=4"
+            onerror="this.src='assets/avatar.svg'"
+            alt="รูปโปรไฟล์ของ Watthikon Dong"
             class="avatar"
             width="88"
             height="88"
@@ -43,20 +43,19 @@
           <div class="hero-intro">
             <span class="status-badge">
               <span class="status-dot" aria-hidden="true"></span>
-              พร้อมรับงาน / เปิดรับโอกาสใหม่
+              นักพัฒนาเว็บและระบบการศึกษา
             </span>
-            <h1 id="profile-name">สวัสดีครับ, ผมชื่อ [ชื่อ-นามสกุลของคุณ]</h1>
-            <p class="role-title">นักออกแบบและพัฒนาเว็บ • Creative Developer</p>
+            <h1 id="profile-name">สวัสดีครับ, ผม Watthikon Dong</h1>
+            <p class="role-title">Web Developer • TypeScript, React &amp; Interactive Web</p>
           </div>
         </div>
 
         <p class="hero-bio">
-          ผมสนใจการสร้างงานที่เรียบง่าย ใช้งานได้จริง และใส่ใจรายละเอียดเล็กๆ น้อยๆ
-          หน้านี้รวบรวมโปรไฟล์และผลงานบางส่วนที่ผมภูมิใจตลอดช่วงที่ผ่านมาครับ
+          ผมพัฒนาเว็บแอปพลิเคชันและเครื่องมือดิจิทัลที่ใช้งานได้จริง ทั้งระบบงานโรงเรียน เว็บจำลองการเรียนรู้ และโปรเจกต์ทดลองสนุกๆ หน้านี้รวบรวมผลงานจาก GitHub ของผมครับ
         </p>
 
         <div class="hero-actions">
-          <a href="#works" class="btn btn-primary">ดูผลงานทั้งหมด</a>
+          <a href="#works" class="btn btn-primary">ดูผลงานทั้งหมด (8)</a>
           <a href="#contact" class="btn btn-secondary">ติดต่อพูดคุย</a>
         </div>
       </section>
@@ -64,83 +63,203 @@
       <!-- ==================== 3. แฟ้มสะสมผลงาน (Portfolio / Selected Works) ==================== -->
       <section id="works" class="section" aria-labelledby="works-heading">
         <div class="section-header">
-          <h2 id="works-heading">ผลงานคัดสรร</h2>
+          <h2 id="works-heading">ผลงานเว็บไซต์และโปรเจกต์</h2>
           <p class="section-subtitle">คลิกที่การ์ดเพื่อดูรายละเอียดเพิ่มเติม</p>
         </div>
 
         <div class="works-grid">
-          <!-- ผลงานชิ้นที่ 1 -->
+          <!-- 1. Student Behavior Management System -->
           <article
             class="work-card"
             tabindex="0"
             role="button"
-            data-title="Minimal Note App"
+            data-title="Student Behavior Management System"
             data-category="Web Application • 2026"
             data-image="assets/work-1.svg"
-            data-description="เว็บแอปจดบันทึกแบบมินิมอลที่เน้นความเร็วและการจัดหมวดหมู่ด้วยแท็ก รองรับการใช้งานออฟไลน์และซิงก์ข้อมูลอัตโนมัติ"
-            data-tags="HTML,CSS,JavaScript,Local Storage"
-            data-link="https://github.com/username/minimal-note"
+            data-description="ระบบบริหารจัดการและติดตามพฤติกรรมนักเรียน พัฒนาด้วย TypeScript เพื่อช่วยให้ครูและฝ่ายกิจการนักเรียนบันทึกและดูภาพรวมข้อมูลได้อย่างเป็นระบบ"
+            data-tags="TypeScript,Web App,Education"
           >
             <div class="work-thumb">
-              <img src="assets/work-1.svg" alt="ภาพตัวอย่างผลงาน Minimal Note App" loading="lazy" />
+              <img src="assets/work-1.svg" alt="ภาพตัวอย่างผลงาน Student Behavior Management System" loading="lazy" />
             </div>
             <div class="work-body">
               <div class="work-meta">
-                <span class="work-tag">Web App</span>
+                <span class="work-tag">TypeScript</span>
                 <span class="work-year">2026</span>
               </div>
-              <h3 class="work-title">Minimal Note App</h3>
-              <p class="work-summary">เว็บแอปจดบันทึกแบบมินิมอล เน้นความเร็วและการจัดระเบียบไอเดีย</p>
+              <h3 class="work-title">Student Behavior System</h3>
+              <p class="work-summary">ระบบบริหารจัดการและติดตามพฤติกรรมนักเรียน</p>
             </div>
           </article>
 
-          <!-- ผลงานชิ้นที่ 2 -->
+          <!-- 2. Takuktaisuksa Portal -->
           <article
             class="work-card"
             tabindex="0"
             role="button"
-            data-title="Studio Landing Page"
-            data-category="UI Design & Frontend • 2025"
+            data-title="Takuktaisuksa Portal"
+            data-category="School Portal • 2026"
             data-image="assets/work-2.svg"
-            data-description="ออกแบบและพัฒนาหน้าเว็บไซต์แนะนำสตูดิโอสร้างสรรค์ เน้นการจัดวางตัวอักษรที่อ่านง่าย ภาพขนาดใหญ่ และรองรับการแสดงผลทุกหน้าจอ"
-            data-tags="UI Design,Responsive,CSS Grid"
-            data-link="https://github.com/username/studio-landing"
+            data-description="เว็บพอร์ทัลกลางสำหรับโรงเรียนตะกุกใต้ศึกษา รวบรวมลิงก์ระบบงานและบริการออนไลน์ต่างๆ ไว้ในหน้าเดียว"
+            data-tags="TypeScript,Portal,School System"
           >
             <div class="work-thumb">
-              <img src="assets/work-2.svg" alt="ภาพตัวอย่างผลงาน Studio Landing Page" loading="lazy" />
+              <img src="assets/work-2.svg" alt="ภาพตัวอย่างผลงาน Takuktaisuksa Portal" loading="lazy" />
             </div>
             <div class="work-body">
               <div class="work-meta">
-                <span class="work-tag">UI &amp; Web</span>
-                <span class="work-year">2025</span>
+                <span class="work-tag">TypeScript</span>
+                <span class="work-year">2026</span>
               </div>
-              <h3 class="work-title">Studio Landing Page</h3>
-              <p class="work-summary">หน้าเว็บแนะนำสตูดิโอ ดีไซน์สะอาดตาและโหลดไวบนมือถือ</p>
+              <h3 class="work-title">Takuktaisuksa Portal</h3>
+              <p class="work-summary">เว็บพอร์ทัลรวมระบบงานของโรงเรียนตะกุกใต้ศึกษา</p>
             </div>
           </article>
 
-          <!-- ผลงานชิ้นที่ 3 -->
+          <!-- 3. ระบบบันทึกการนิเทศการสอน -->
           <article
             class="work-card"
             tabindex="0"
             role="button"
-            data-title="Personal Finance Tracker"
-            data-category="Side Project • 2025"
+            data-title="ระบบบันทึกการนิเทศการสอน"
+            data-category="Education Web App • 2026"
             data-image="assets/work-3.svg"
-            data-description="เครื่องมือบันทึกรายรับ-รายจ่ายส่วนตัวแบบง่ายๆ พร้อมสรุปภาพรวมรายเดือนเป็นกราฟที่เข้าใจได้ทันที"
-            data-tags="Dashboard,Chart,JavaScript"
-            data-link="https://github.com/username/finance-tracker"
+            data-description="ระบบบันทึกและสรุปผลการนิเทศการสอนครูภายใน โรงเรียนตะกุกใต้ศึกษา ช่วยลดงานเอกสารและจัดเก็บข้อมูลเป็นหมวดหมู่"
+            data-tags="JavaScript,Web App,Education"
           >
             <div class="work-thumb">
-              <img src="assets/work-3.svg" alt="ภาพตัวอย่างผลงาน Personal Finance Tracker" loading="lazy" />
+              <img src="assets/work-3.svg" alt="ภาพตัวอย่างผลงาน ระบบบันทึกการนิเทศการสอน" loading="lazy" />
             </div>
             <div class="work-body">
               <div class="work-meta">
-                <span class="work-tag">Side Project</span>
+                <span class="work-tag">JavaScript</span>
+                <span class="work-year">2026</span>
+              </div>
+              <h3 class="work-title">ระบบบันทึกการนิเทศการสอน</h3>
+              <p class="work-summary">ระบบบันทึกการนิเทศการสอนครูภายใน โรงเรียนตะกุกใต้ศึกษา</p>
+            </div>
+          </article>
+
+          <!-- 4. ระบบเลือกชุมนุม -->
+          <article
+            class="work-card"
+            tabindex="0"
+            role="button"
+            data-title="ระบบเลือกชุมนุม (Club Selection System)"
+            data-category="Full-Stack Web • 2026"
+            data-image="assets/work-4.svg"
+            data-description="ระบบลงทะเบียนเลือกชุมนุมออนไลน์ พัฒนาด้วย React 19 และ Cloudflare Workers (Hono) รองรับการใช้งานพร้อมกันได้อย่างรวดเร็ว"
+            data-tags="React 19,TypeScript,Cloudflare Workers,Hono"
+          >
+            <div class="work-thumb">
+              <img src="assets/work-4.svg" alt="ภาพตัวอย่างผลงาน ระบบเลือกชุมนุม" loading="lazy" />
+            </div>
+            <div class="work-body">
+              <div class="work-meta">
+                <span class="work-tag">React + Hono</span>
+                <span class="work-year">2026</span>
+              </div>
+              <h3 class="work-title">ระบบเลือกชุมนุม</h3>
+              <p class="work-summary">ระบบลงทะเบียนเลือกชุมนุมด้วย React 19 + Cloudflare Workers</p>
+            </div>
+          </article>
+
+          <!-- 5. ChemLab Sandbox -->
+          <article
+            class="work-card"
+            tabindex="0"
+            role="button"
+            data-title="ChemLab Sandbox"
+            data-category="Interactive Simulator • 2026"
+            data-image="assets/work-5.svg"
+            data-description="Interactive Virtual Chemistry Lab Simulator ห้องปฏิบัติการเคมีเสมือนจริงบนเว็บ ให้ผู้เรียนทดลองผสมสารและสังเกตปฏิกิริยาได้อย่างปลอดภัย"
+            data-tags="TypeScript,Interactive,EdTech"
+          >
+            <div class="work-thumb">
+              <img src="assets/work-5.svg" alt="ภาพตัวอย่างผลงาน ChemLab Sandbox" loading="lazy" />
+            </div>
+            <div class="work-body">
+              <div class="work-meta">
+                <span class="work-tag">TypeScript</span>
+                <span class="work-year">2026</span>
+              </div>
+              <h3 class="work-title">ChemLab Sandbox</h3>
+              <p class="work-summary">ห้องปฏิบัติการเคมีเสมือนจริงแบบโต้ตอบได้บนเว็บ</p>
+            </div>
+          </article>
+
+          <!-- 6. OpenWhip -->
+          <article
+            class="work-card"
+            tabindex="0"
+            role="button"
+            data-title="OpenWhip"
+            data-category="Creative Utility • 2026"
+            data-image="assets/work-8.svg"
+            data-description="Digital whip desktop utility for AI pair programming with fluid physics and screen overlay — เครื่องมือสร้างสีสันขณะเขียนโค้ดคู่กับ AI"
+            data-tags="HTML,Physics,Interactive"
+            data-link="https://github.com/watthikon1/openwhip"
+          >
+            <div class="work-thumb">
+              <img src="assets/work-8.svg" alt="ภาพตัวอย่างผลงาน OpenWhip" loading="lazy" />
+            </div>
+            <div class="work-body">
+              <div class="work-meta">
+                <span class="work-tag">HTML / Physics</span>
+                <span class="work-year">2026</span>
+              </div>
+              <h3 class="work-title">OpenWhip</h3>
+              <p class="work-summary">เครื่องมือ Digital whip พร้อมฟิสิกส์ของไหลสำหรับ AI pair programming</p>
+            </div>
+          </article>
+
+          <!-- 7. Personal Portfolio (Bento Grid) -->
+          <article
+            class="work-card"
+            tabindex="0"
+            role="button"
+            data-title="Bento Grid Portfolio"
+            data-category="Web Design • 2026"
+            data-image="assets/work-6.svg"
+            data-description="Personal Portfolio Website (Bento Grid) - Watthikon Dong เว็บไซต์โปรไฟล์ส่วนตัวในรูปแบบเลย์เอาต์ Bento Grid"
+            data-tags="CSS,Bento Grid,Portfolio"
+            data-link="https://github.com/watthikon1/portfolio"
+          >
+            <div class="work-thumb">
+              <img src="assets/work-6.svg" alt="ภาพตัวอย่างผลงาน Bento Grid Portfolio" loading="lazy" />
+            </div>
+            <div class="work-body">
+              <div class="work-meta">
+                <span class="work-tag">CSS Grid</span>
+                <span class="work-year">2026</span>
+              </div>
+              <h3 class="work-title">Bento Grid Portfolio</h3>
+              <p class="work-summary">เว็บไซต์โปรไฟล์ส่วนตัวดีไซน์ Bento Grid</p>
+            </div>
+          </article>
+
+          <!-- 8. Uno Elements -->
+          <article
+            class="work-card"
+            tabindex="0"
+            role="button"
+            data-title="Uno Elements"
+            data-category="Web Game • 2025"
+            data-image="assets/work-7.svg"
+            data-description="เกมการ์ด Uno Elements ที่ผสมผสานกติกาเกมไพ่ยอดนิยมเข้ากับธาตุต่างๆ"
+            data-tags="Web Game,Interactive"
+            data-link="https://github.com/watthikon1/uno-elements"
+          >
+            <div class="work-thumb">
+              <img src="assets/work-7.svg" alt="ภาพตัวอย่างผลงาน Uno Elements" loading="lazy" />
+            </div>
+            <div class="work-body">
+              <div class="work-meta">
+                <span class="work-tag">Web Game</span>
                 <span class="work-year">2025</span>
               </div>
-              <h3 class="work-title">Personal Finance Tracker</h3>
-              <p class="work-summary">โปรเจกต์บันทึกรายรับ-รายจ่ายส่วนตัว พร้อมสรุปกราฟรายเดือน</p>
+              <h3 class="work-title">Uno Elements</h3>
+              <p class="work-summary">เกมการ์ด Uno เวอร์ชันธีมธาตุ</p>
             </div>
           </article>
         </div>
@@ -155,21 +274,22 @@
         <div class="about-grid">
           <div class="about-text">
             <p>
-              มีประสบการณ์ในการออกแบบและสร้างงานดิจิทัล โดยเน้นความสมดุลระหว่างความสวยงามและความเข้าใจง่ายของผู้ใช้งาน
+              พัฒนาเว็บแอปพลิเคชันหลากหลายรูปแบบ ตั้งแต่ระบบบริหารจัดการในสถานศึกษา พอร์ทัลโรงเรียน ไปจนถึงเว็บจำลองการเรียนรู้และเกมบนเบราว์เซอร์
             </p>
             <p>
-              ปัจจุบันกำลังมองหาโปรเจกต์สนุกๆ ที่ได้ร่วมงานกับทีมที่ใส่ใจในคุณภาพของงาน
+              เน้นการออกแบบหน้าตาที่สะอาดตา ใช้งานง่าย และเลือกใช้เทคโนโลยีที่เหมาะกับงานจริง
             </p>
           </div>
 
           <div class="skills-box">
-            <h3>เครื่องมือและความถนัด</h3>
+            <h3>เครื่องมือและเทคโนโลยีที่ใช้</h3>
             <ul class="skills-list">
-              <li>UI / UX Design</li>
-              <li>HTML &amp; CSS</li>
+              <li>TypeScript</li>
+              <li>React</li>
               <li>JavaScript</li>
-              <li>Responsive Web</li>
-              <li>Figma</li>
+              <li>HTML &amp; CSS</li>
+              <li>Cloudflare Workers</li>
+              <li>Hono</li>
               <li>Git &amp; GitHub</li>
             </ul>
           </div>
@@ -181,29 +301,25 @@
         <div class="contact-card">
           <h2 id="contact-heading">มาคุยกันได้นะครับ</h2>
           <p>
-            หากสนใจร่วมงาน สอบถามข้อมูล หรือแค่อยากทักทาย สามารถติดต่อผมได้ทางอีเมลหรือโซเชียลด้านล่างนี้เลยครับ
+            หากสนใจร่วมงาน สอบถามเกี่ยวกับโปรเจกต์ หรือแค่อยากทักทาย สามารถติดต่อผมได้ทางอีเมลหรือ GitHub ด้านล่างนี้เลยครับ
           </p>
 
           <div class="contact-actions">
-            <a href="mailto:hello@example.com" class="btn btn-primary">
+            <a href="mailto:watthikon.dong@gmail.com" class="btn btn-primary">
               ส่งอีเมลหาผม
             </a>
             <button
               type="button"
               class="btn btn-secondary"
               id="copy-email-btn"
-              data-email="hello@example.com"
+              data-email="watthikon.dong@gmail.com"
             >
               คัดลอกอีเมล
             </button>
           </div>
 
           <div class="social-links" aria-label="ช่องทางโซเชียล">
-            <a href="https://github.com/username" target="_blank" rel="noopener noreferrer">GitHub</a>
-            <span aria-hidden="true">·</span>
-            <a href="https://linkedin.com/in/username" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-            <span aria-hidden="true">·</span>
-            <a href="https://instagram.com/username" target="_blank" rel="noopener noreferrer">Instagram</a>
+            <a href="https://github.com/watthikon1" target="_blank" rel="noopener noreferrer">GitHub (@watthikon1)</a>
           </div>
         </div>
       </section>
@@ -211,7 +327,7 @@
 
     <!-- ==================== 6. ส่วนท้าย (Footer) ==================== -->
     <footer class="site-footer">
-      <p>© <span id="current-year">2026</span> [ชื่อของคุณ]. Built simply for GitHub Pages.</p>
+      <p>© <span id="current-year">2026</span> Watthikon Dong. Hosted on GitHub Pages.</p>
     </footer>
   </div>
 
@@ -244,7 +360,7 @@
             rel="noopener noreferrer"
             class="btn btn-primary"
           >
-            ดูโปรเจกต์ / ซอร์สโค้ด
+            ดูโปรเจกต์บน GitHub
           </a>
         </div>
       </div>
